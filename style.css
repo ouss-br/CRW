@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root{
+    /* Suggested Palette */
+    /* You still can create or choose your own colors */
+    --mustard: hsla(44, 96%, 69%, 1);
+    --periwinkle: rgba(212, 217, 250, 0.788);
+    --emerald: hsla(139, 50%, 64%, 1);
+    --shadow-grey: hsla(240, 9%, 10%, 1);
+    --white: hsla(0, 0%, 100%, 1);
+    --sweet-salmon: hsla(8, 100%, 77%, 1);
+
+    --fontFamily: "Arvo", serif;
+}
+
+*{
+    margin:0px;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+body{
+   
+    height: 100vh;
+    width: 100vw;
+    max-width: 100%;
+
+}
+header{
+    
+    .head{
+        background-color: var(--emerald);
+    }
+    .nav{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        
+        padding: 2rem;
+    
+    
+    }
+    
+    .menu{
+        display: flex;
+        flex-direction: row;
+        gap: 1rem;
+    
+    }
+    .menu :hover{
+        color: white;
+    }
+
+    .logo{
+        width: max-content;
+    
+    }
+    a{
+        text-decoration-line: none;
+        color: black;
+    }
+    .login :hover{
+        color: white;
+    }
+  
+    
+    ul{
+        list-style-type: none;
+    }
+    .join{
+        display: flex;
+        align-items: baseline;
+    }
+
+    .new-account{
+        margin: 1rem;
+        padding: 0.7rem;
+        border-radius: 8px;
+        border-style: none;
+        background-color: black;
+
+        a{
+            color: white;
+        }
+        
+
+    }
+    a:hover{
+        color: var(--emerald);
+    }
+
+   
+    
+
+    
+    .description{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+       
+        h1{
+             font-size: 4rem;
+        }
+
+
+        p{
+             max-width: 40%;
+             line-height: 1.5rem;
+        }
+
+        .jot-lm{
+             margin: 2rem;
+            a:hover {
+                color: var(--emerald);
+            }
+        }
+
+        .jot , .lm{
+
+               padding: 0.9rem;
+               border-radius: 8px;
+               border-style: none;
+               margin: 0.5rem;
+
+        }
+
+        .jot{
+           
+             background-color: black;
+             a{
+                color: white;
+             }
+            
+        }
+
+        .lm{
+
+             padding: 0.7rem;
+             border-radius: 8px;
+           
+        }
+      
+       
+       
+        
+    }
+}
+
+main{
+    margin: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+   
+    
+    
+    .oiin{
+        width: max-content;
+        margin-bottom: 15rem;
+    }
+
+    .our-story{
+         border-radius: 10px;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         text-align: center;
+         line-height: 1.5rem;
+         background-color: var(--periwinkle);
+         padding-bottom: 15rem;
+         padding-top: 3rem;
+         
+
+        p{
+            margin: 2rem;
+            max-width: 40%;
+        
+
+        } 
+        
+
+    }
+
+    .team{
+       width: 50rem;
+       height: 25rem;
+       border-radius: 8px;
+       margin-top: -12.5rem;
+    }
+
+    .jot-lm{
+             margin: 2rem;
+    }
+
+    .jot , .lm{
+
+               padding: 0.9rem;
+               border-radius: 8px;
+               border-style: none;
+               margin: 0.5rem;
+                a{
+                     text-decoration-line: none;
+                }
+
+    }
+
+    .jot{
+           
+             background-color: black;
+             a{
+                color: white;
+             }
+
+            a:hover{
+                color: var(--emerald);
+            }
+            
+    }
+
+    .lm{
+
+             padding: 0.7rem;
+             border-radius: 8px;
+             a{
+                color: black;
+             }
+           a:hover{
+            color: var(--emerald);
+           }
+    }
+
+    .our-team{
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 2rem;
+        width: 90%;
+
+
+    }
+    .member{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        border-radius: 8px;
+        padding: 0.7rem;
+        background-color: rgba(221, 237, 241, 0.507);
+
+    }
+    .img-red, .img-green, .img-blue, .img-yellow{
+            width: 150px;
+            border-radius: 8px;
+    }
+    
+     h4{
+            margin: 0.5rem;
+    }
+    .img-blue{
+        background-color: var(--periwinkle);
+
+    }
+    .img-green{
+        background-color: var(--emerald);
+
+    }
+    .img-red{
+        background-color: var(--sweet-salmon);
+
+    }
+    .img-yellow{
+        background-color: var(--mustard);
+
+    }
+
+}
+
+footer{
+    color: black;
+    background-color: var(--emerald);
+    padding: 40px;
+    p{
+        display: flex;
+        justify-content: flex-start;
+        margin-left: 10px;
+    }
+
+
+}
+   
+
+
+
+
+
+    
